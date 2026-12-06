@@ -1,0 +1,19 @@
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Переменные окружения (секреты и пароли)
+.env
+
+# Локальная база данных SQLite и файлы WAL
+*.db
+*.db-shm
+*.db-wal
+
+# Системные и IDE файлы
+.vscode/
+.idea/
+.DS_Store
